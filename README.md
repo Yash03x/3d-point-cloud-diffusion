@@ -1,10 +1,12 @@
 # Generating 3D point clouds with diffusion
 
-[Replay the denoising process](https://yash03x.github.io/#diffusion) · [Read the experiment report](report.pdf) · [Browse the checkpoints](models/)
+[Interactive comparison](https://yash03x.github.io/?view=compare#diffusion) · [How the viewer works](docs/replay.md) · [Experiment report](report.pdf) · [Checkpoints](models/)
 
 How much does the noise schedule matter when a diffusion model learns a shape? We trained denoising diffusion probabilistic models (DDPMs) on two distributions, a **helix** and a **sine surface**. The best schedule depended on the shape.
 
-In the interactive demo, both runs start from the same 2,048 points sampled from Gaussian noise. Switch between the two shapes, rotate the view, or scrub through all 100 denoising steps. The browser replays samples from the saved models, so you can explore the results without a Python environment.
+[![Final frame of the replay showing a helix on the left and a sine surface on the right](docs/compare.png)](https://yash03x.github.io/?view=compare#diffusion)
+
+**Try it.** Drag the slider to zero to see identical clouds of 2,048 points. Press play to follow all 100 denoising steps. Select **Rotate** to turn both clouds together.
 
 ## Results
 
@@ -28,4 +30,4 @@ On the helix, the linear schedule had the lowest training EMD, but the quadratic
 
 ## Team
 
-Sainath Vavilapalli, Suman Chaitanya and Yash Mailapalli · CS 726, IIT Bombay
+Sainath Vavilapalli, Suman Chaitanya and Yash Mailapalli worked on the CS 726 experiments at IIT Bombay. Yash built the [sample exporter and browser replay](docs/replay.md) from our saved checkpoints.
